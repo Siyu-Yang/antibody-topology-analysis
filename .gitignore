@@ -1,0 +1,31 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.env
+.venv/
+env/
+
+# Data & outputs (large files — not tracked)
+dataset/cif/
+output_results_new/
+master_gfv_*.csv
+*.jpg
+*.png
+
+# Keep placeholder dirs
+!output_results_new/.gitkeep
+!dataset/cif/.gitkeep
+
+# Jupyter
+.ipynb_checkpoints/
+*.ipynb
+
+# OS
+.DS_Store
+Thumbs.db
+
+# ORCA binary (not redistributed)
+orca
