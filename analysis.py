@@ -8,24 +8,7 @@ from sklearn.cluster import KMeans
 from sklearn.preprocessing import StandardScaler
 from math import pi
 
-# --- 1. 数据加载与预处理 ---
-# def load_and_normalize(label):
-#     df = pd.read_csv(f"master_gfv_{label}.csv")
-#     # 将字符串形式的列表转换为 numpy array
-#     if isinstance(df['gfv_vector'].iloc[0], str):
-#         df['gfv_vector'] = df['gfv_vector'].apply(lambda x: np.fromstring(x.strip("[]"), sep=','))
-    
-#     # 提取矩阵 (N_samples x 15_orbits)
-#     counts = np.stack(df['gfv_vector'].values)
-    
-#     # 计算 Relative GFV (归一化)
-#     # 增加 1e-9 防止除零
-#     rel_gfv = counts / (counts.sum(axis=1, keepdims=True) + 1e-9)
-    
-#     # 计算 Log-scale GFV (用于雷达图)
-#     log_gfv = np.log10(counts + 1)
-    
-#     return rel_gfv, log_gfv, df['pdb_id'].values
+
 def load_and_normalize(label):
     df = pd.read_csv(f"master_gfv_{label}.csv")
     if isinstance(df['gfv_vector'].iloc[0], str):
